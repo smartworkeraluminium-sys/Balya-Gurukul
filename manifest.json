@@ -1,0 +1,9 @@
+{
+  "name": "বাল্য গুরুকুল — সনাতন শিক্ষালয়",
+  "short_name": "বাল্য গুরুকুল",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#D95D24",
+  "lang": "bn"
+}
