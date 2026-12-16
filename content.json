@@ -1,5 +1,5 @@
 {
-  "appVersion": "7.0",
+  "appVersion": "9.0",
   "masterAzAudio": "audio/a_to_l.mp4",
   "songs": [
     {
@@ -140,87 +140,403 @@
   "banglaLetters": [
     {
       "letter": "অ",
-      "word": "অর্জুন / অযোধ্যা",
-      "desc": "বীর অর্জুন ও পবিত্র অযোধ্যা নগরী",
-      "audio": "audio/bn_a.mp3"
+      "group": "স্বরবর্ণ",
+      "word": "অজগর",
+      "desc": "অ-এ অজগর আসছে তেড়ে",
+      "img": "images/bangla/bn_01.jpg",
+      "audio": "audio/bangla/bn_01.mp3"
     },
     {
       "letter": "আ",
-      "word": "আশ্রম",
-      "desc": "ঋষিমুনিদের শান্ত শিক্ষালয়",
-      "audio": "audio/bn_aa.mp3"
+      "group": "স্বরবর্ণ",
+      "word": "আম",
+      "desc": "আ-এ আমটি আমি খাব পেড়ে",
+      "img": "images/bangla/bn_02.jpg",
+      "audio": "audio/bangla/bn_02.mp3"
     },
     {
       "letter": "ই",
-      "word": "ইন্দ্রদেব",
-      "desc": "দেবরাজ ইন্দ্র ও মেঘের দেবতা",
-      "audio": "audio/bn_i.mp3"
+      "group": "স্বরবর্ণ",
+      "word": "ইঁদুর",
+      "desc": "ই-এ ইঁদুর ছানা ভয়ে মরে",
+      "img": "images/bangla/bn_03.jpg",
+      "audio": "audio/bangla/bn_03.mp3"
     },
     {
       "letter": "ঈ",
-      "word": "ঈশ্বর",
-      "desc": "সকলের মঙ্গলময় পরমপিতা",
-      "audio": "audio/bn_ii.mp3"
+      "group": "স্বরবর্ণ",
+      "word": "ঈগল",
+      "desc": "ঈ-এ ঈগল পাখি পাছে ধরে",
+      "img": "images/bangla/bn_04.jpg",
+      "audio": "audio/bangla/bn_04.mp3"
     },
     {
       "letter": "উ",
-      "word": "উপনিষদ",
-      "desc": "প্রাচীন সনাতন জ্ঞানের ভাণ্ডার",
-      "audio": "audio/bn_u.mp3"
+      "group": "স্বরবর্ণ",
+      "word": "উট",
+      "desc": "উ-এ উট চলেছে মুখটি তুলে",
+      "img": "images/bangla/bn_05.jpg",
+      "audio": "audio/bangla/bn_05.mp3"
+    },
+    {
+      "letter": "ঊ",
+      "group": "স্বরবর্ণ",
+      "word": "ঊষা",
+      "desc": "ঊ-এ ঊষা হাসে পূব আকাশে",
+      "img": "images/bangla/bn_06.jpg",
+      "audio": "audio/bangla/bn_06.mp3"
     },
     {
       "letter": "ঋ",
+      "group": "স্বরবর্ণ",
       "word": "ঋষি",
-      "desc": "তপস্বী ও জ্ঞানী গুরুদেব",
-      "audio": "audio/bn_ri.mp3"
+      "desc": "ঋ-এ ঋষি মশাই বসেন ধ্যানে",
+      "img": "images/bangla/bn_07.jpg",
+      "audio": "audio/bangla/bn_07.mp3"
+    },
+    {
+      "letter": "এ",
+      "group": "স্বরবর্ণ",
+      "word": "এক্কাগাড়ি",
+      "desc": "এ-এ এক্কাগাড়ি খুব ছুটেছে",
+      "img": "images/bangla/bn_08.jpg",
+      "audio": "audio/bangla/bn_08.mp3"
+    },
+    {
+      "letter": "ঐ",
+      "group": "স্বরবর্ণ",
+      "word": "ঐরাবত",
+      "desc": "ঐ-এ ঐরাবত ওই আসছে হেঁটে",
+      "img": "images/bangla/bn_09.jpg",
+      "audio": "audio/bangla/bn_09.mp3"
     },
     {
       "letter": "ও",
-      "word": "ওঁ",
-      "desc": "সৃষ্টির আদি পবিত্র ধ্বনি",
-      "audio": "audio/bn_o.mp3"
+      "group": "স্বরবর্ণ",
+      "word": "ওল",
+      "desc": "ও-এ ওল খেও না ধরবে গলা",
+      "img": "images/bangla/bn_10.jpg",
+      "audio": "audio/bangla/bn_10.mp3"
+    },
+    {
+      "letter": "ঔ",
+      "group": "স্বরবর্ণ",
+      "word": "ঔষধ",
+      "desc": "ঔ-এ ঔষধ খেতে মিছে বলা",
+      "img": "images/bangla/bn_11.jpg",
+      "audio": "audio/bangla/bn_11.mp3"
     },
     {
       "letter": "ক",
-      "word": "কৃষ্ণ / কৈলাস",
-      "desc": "বাঁশিওয়ালা শ্রীকৃষ্ণ ও শিবের কৈলাস",
-      "audio": "audio/bn_ka.mp3"
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "কাকাতুয়া",
+      "desc": "ক-এ কাকাতুয়ার মাথায় ঝুঁটি",
+      "img": "images/bangla/bn_12.jpg",
+      "audio": "audio/bangla/bn_12.mp3"
+    },
+    {
+      "letter": "খ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "খ্যাঁকশিয়াল",
+      "desc": "খ-এ খ্যাঁকশিয়ালটি পালায় ছুটি",
+      "img": "images/bangla/bn_13.jpg",
+      "audio": "audio/bangla/bn_13.mp3"
     },
     {
       "letter": "গ",
-      "word": "গঙ্গা / গণেশ",
-      "desc": "পবিত্র গঙ্গা নদী ও সিদ্ধিদাতা গণেশ",
-      "audio": "audio/bn_ga.mp3"
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "গরু",
+      "desc": "গ-এ গরু বাছুর দাঁড়িয়ে আছে",
+      "img": "images/bangla/bn_14.jpg",
+      "audio": "audio/bangla/bn_14.mp3"
+    },
+    {
+      "letter": "ঘ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ঘুঘু",
+      "desc": "ঘ-এ ঘুঘু পাখি ডাকছে বসে",
+      "img": "images/bangla/bn_15.jpg",
+      "audio": "audio/bangla/bn_15.mp3"
+    },
+    {
+      "letter": "ঙ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ভোঁকো মাঝি ব্যাঙ",
+      "desc": "ঙ-এ ভোঁকো মাঝি ব্যাঙ",
+      "img": "images/bangla/bn_16.jpg",
+      "audio": "audio/bangla/bn_16.mp3"
+    },
+    {
+      "letter": "চ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "চিতাবাঘ",
+      "desc": "চ-এ চিতাবাঘের সরু ঠ্যাং",
+      "img": "images/bangla/bn_17.jpg",
+      "audio": "audio/bangla/bn_17.mp3"
+    },
+    {
+      "letter": "ছ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ছাগলছানা",
+      "desc": "ছ-এ ছাগলছানা লাফিয়ে চলে",
+      "img": "images/bangla/bn_18.jpg",
+      "audio": "audio/bangla/bn_18.mp3"
+    },
+    {
+      "letter": "জ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "জাহাজ",
+      "desc": "জ-এ জাহাজ ভাসে সাগর জলে",
+      "img": "images/bangla/bn_19.jpg",
+      "audio": "audio/bangla/bn_19.mp3"
+    },
+    {
+      "letter": "ঝ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ঝাড়ু",
+      "desc": "ঝ-এ ঝাড়ু হাতে এল কানাই",
+      "img": "images/bangla/bn_20.jpg",
+      "audio": "audio/bangla/bn_20.mp3"
+    },
+    {
+      "letter": "ঞ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ঞোঁচো",
+      "desc": "ঞ-এ ঞোঁচো বলে কেঁদে ওঠে",
+      "img": "images/bangla/bn_21.jpg",
+      "audio": "audio/bangla/bn_21.mp3"
+    },
+    {
+      "letter": "ট",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "টিয়াপাখি",
+      "desc": "ট-এ টিয়াপাখির ঠোঁটটি লাল",
+      "img": "images/bangla/bn_22.jpg",
+      "audio": "audio/bangla/bn_22.mp3"
+    },
+    {
+      "letter": "ঠ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ঠাকুরদাদা",
+      "desc": "ঠ-এ ঠাকুরদাদার শুকনো গাল",
+      "img": "images/bangla/bn_23.jpg",
+      "audio": "audio/bangla/bn_23.mp3"
+    },
+    {
+      "letter": "ড",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ডুলি",
+      "desc": "ড-এ ডুলি কাঁধে বেহারা চলে",
+      "img": "images/bangla/bn_24.jpg",
+      "audio": "audio/bangla/bn_24.mp3"
+    },
+    {
+      "letter": "ঢ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ঢুলি",
+      "desc": "ঢ-এ ঢুলি ভায়া ঢোলক বাজায়",
+      "img": "images/bangla/bn_25.jpg",
+      "audio": "audio/bangla/bn_25.mp3"
+    },
+    {
+      "letter": "ণ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "‘ণ’-এর মাথায় ছাতা",
+      "desc": "ণ-এ ‘ণ’-এর মাথায় ছাতা",
+      "img": "images/bangla/bn_26.jpg",
+      "audio": "audio/bangla/bn_26.mp3"
     },
     {
       "letter": "ত",
-      "word": "তুলসী",
-      "desc": "পবিত্র ও ঔষধি তুলসী গাছ",
-      "audio": "audio/bn_ta.mp3"
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "তিমি",
+      "desc": "ত-এ তিমি আপন শিকার ধরে",
+      "img": "images/bangla/bn_27.jpg",
+      "audio": "audio/bangla/bn_27.mp3"
+    },
+    {
+      "letter": "থ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "থালা",
+      "desc": "থ-এ থালা ভরা আছে অন্ন",
+      "img": "images/bangla/bn_28.jpg",
+      "audio": "audio/bangla/bn_28.mp3"
+    },
+    {
+      "letter": "দ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "দোয়াত",
+      "desc": "দ-এ দোয়াত ভরা কালি আছে",
+      "img": "images/bangla/bn_29.jpg",
+      "audio": "audio/bangla/bn_29.mp3"
+    },
+    {
+      "letter": "ধ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ধোপা",
+      "desc": "ধ-এ ধোপা কেমন কাপড় কাচে",
+      "img": "images/bangla/bn_30.jpg",
+      "audio": "audio/bangla/bn_30.mp3"
+    },
+    {
+      "letter": "ন",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "নৌকা",
+      "desc": "ন-এ নৌকা ভাসে নদীর জলে",
+      "img": "images/bangla/bn_31.jpg",
+      "audio": "audio/bangla/bn_31.mp3"
     },
     {
       "letter": "প",
+      "group": "ব্যঞ্জনবর্ণ",
       "word": "পদ্মফুল",
-      "desc": "মা সরস্বতী ও লক্ষ্মীর প্রিয় ফুল",
-      "audio": "audio/bn_pa.mp3"
+      "desc": "প-এ পদ্মফুল ফোটে দিঘির জলে",
+      "img": "images/bangla/bn_32.jpg",
+      "audio": "audio/bangla/bn_32.mp3"
+    },
+    {
+      "letter": "ফ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ফড়িং",
+      "desc": "ফ-এ ফড়িং লাফিয়ে চলে",
+      "img": "images/bangla/bn_33.jpg",
+      "audio": "audio/bangla/bn_33.mp3"
+    },
+    {
+      "letter": "ব",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "বক",
+      "desc": "ব-এ বকটি দাঁড়িয়ে আছে",
+      "img": "images/bangla/bn_34.jpg",
+      "audio": "audio/bangla/bn_34.mp3"
+    },
+    {
+      "letter": "ভ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ভালুক",
+      "desc": "ভ-এ ভালুক নাচতে জানে",
+      "img": "images/bangla/bn_35.jpg",
+      "audio": "audio/bangla/bn_35.mp3"
+    },
+    {
+      "letter": "ম",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ময়ূর",
+      "desc": "ম-এ ময়ূর নাচে পেখম তুলে",
+      "img": "images/bangla/bn_36.jpg",
+      "audio": "audio/bangla/bn_36.mp3"
+    },
+    {
+      "letter": "য",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "যজ্ঞ",
+      "desc": "য-এ যজ্ঞ করেন ঋষি মশাই",
+      "img": "images/bangla/bn_37.jpg",
+      "audio": "audio/bangla/bn_37.mp3"
     },
     {
       "letter": "র",
-      "word": "রামায়ণ",
-      "desc": "সত্য ও আদর্শের মহাকাব্য",
-      "audio": "audio/bn_ra.mp3"
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "রাজহাঁস",
+      "desc": "র-এ রাজহাঁসটি গলা তোলে",
+      "img": "images/bangla/bn_38.jpg",
+      "audio": "audio/bangla/bn_38.mp3"
+    },
+    {
+      "letter": "ল",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "লাটিম",
+      "desc": "ল-এ লাটিম ঘোরে বনবন",
+      "img": "images/bangla/bn_39.jpg",
+      "audio": "audio/bangla/bn_39.mp3"
     },
     {
       "letter": "শ",
+      "group": "ব্যঞ্জনবর্ণ",
       "word": "শঙ্খ",
-      "desc": "শুভ কাজের পবিত্র শঙ্খধ্বনি",
-      "audio": "audio/bn_sha.mp3"
+      "desc": "শ-এ শঙ্খ বাজে পূজার ঘরে",
+      "img": "images/bangla/bn_40.jpg",
+      "audio": "audio/bangla/bn_40.mp3"
+    },
+    {
+      "letter": "ষ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "ষাঁড়",
+      "desc": "ষ-এ ষাঁড়টি ওই গোঁত্তা মারে",
+      "img": "images/bangla/bn_41.jpg",
+      "audio": "audio/bangla/bn_41.mp3"
+    },
+    {
+      "letter": "স",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "সিংহ",
+      "desc": "স-এ সিংহ রাগে কেশর নাড়ে",
+      "img": "images/bangla/bn_42.jpg",
+      "audio": "audio/bangla/bn_42.mp3"
     },
     {
       "letter": "হ",
-      "word": "হনুমান",
-      "desc": "বীরত্ব ও ভক্তির প্রতীক বজরঙ্গবলী",
-      "audio": "audio/bn_ha.mp3"
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "হাসিমুখ",
+      "desc": "হ-এ হাসিমুখটি দেখতে বেশ",
+      "img": "images/bangla/bn_43.jpg",
+      "audio": "audio/bangla/bn_43.mp3"
+    },
+    {
+      "letter": "ড়",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "‘ড়’-এর দফা হলো শেষ",
+      "desc": "ড়-এ ‘ড়’-এর দফা হলো শেষ",
+      "img": "images/bangla/bn_44.jpg",
+      "audio": "audio/bangla/bn_44.mp3"
+    },
+    {
+      "letter": "ঢ়",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "‘ঢ়’-এর মাথা কামড়ে খায়",
+      "desc": "ঢ়-এ ‘ঢ়’-এর মাথা কামড়ে খায়",
+      "img": "images/bangla/bn_45.jpg",
+      "audio": "audio/bangla/bn_45.mp3"
+    },
+    {
+      "letter": "য়",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "‘য়’ ছিল তাই বেঁচে গেল",
+      "desc": "য়-এ ‘য়’ ছিল তাই বেঁচে গেল",
+      "img": "images/bangla/bn_46.jpg",
+      "audio": "audio/bangla/bn_46.mp3"
+    },
+    {
+      "letter": "ৎ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "খণ্ড-ত ওই পুচ্ছের গায়",
+      "desc": "ৎ-এ খণ্ড-ত ওই পুচ্ছের গায়",
+      "img": "images/bangla/bn_47.jpg",
+      "audio": "audio/bangla/bn_47.mp3"
+    },
+    {
+      "letter": "ং",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "অনুস্বারটি হারিয়ে যায়",
+      "desc": "ং-এ অনুস্বারটি হারিয়ে যায়",
+      "img": "images/bangla/bn_48.jpg",
+      "audio": "audio/bangla/bn_48.mp3"
+    },
+    {
+      "letter": "ঃ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "বিসর্গ-এর ভুঁড়ো পেট",
+      "desc": "ঃ-এ বিসর্গ-এর ভুঁড়ো পেট",
+      "img": "images/bangla/bn_49.jpg",
+      "audio": "audio/bangla/bn_49.mp3"
+    },
+    {
+      "letter": "ঁ",
+      "group": "ব্যঞ্জনবর্ণ",
+      "word": "চন্দ্রবিন্দুর মাথা বাঁকা",
+      "desc": "ঁ-এ চন্দ্রবিন্দুর মাথা বাঁকা",
+      "img": "images/bangla/bn_50.jpg",
+      "audio": "audio/bangla/bn_50.mp3"
     }
   ],
   "az": [
@@ -1239,6 +1555,368 @@
       "desc": "মহাবিশ্বের দশটি দিক — পূর্ব, পশ্চিম, উত্তর, দক্ষিণ, ঈশান, অগ্নি, নৈঋত, বায়ু, ঊর্ধ্ব ও অধঃ।",
       "img": "images/numbers/num_10.jpg",
       "audio": "audio/numbers/num_10.mp3"
+    }
+  ],
+  "phonicsWords": [
+    {
+      "word": "CAT",
+      "rule": "CVC",
+      "vowel": "A",
+      "sound": "Short A (অ্যা)",
+      "split": "C (ক) + A (অ্যা) + T (ট)",
+      "bn": "ক্যাট",
+      "meaning": "বিড়াল"
+    },
+    {
+      "word": "BAD",
+      "rule": "CVC",
+      "vowel": "A",
+      "sound": "Short A (অ্যা)",
+      "split": "B (ব) + A (অ্যা) + D (ড)",
+      "bn": "ব্যাড",
+      "meaning": "খারাপ"
+    },
+    {
+      "word": "MAN",
+      "rule": "CVC",
+      "vowel": "A",
+      "sound": "Short A (অ্যা)",
+      "split": "M (ম) + A (অ্যা) + N (ন)",
+      "bn": "ম্যান",
+      "meaning": "মানুষ"
+    },
+    {
+      "word": "BED",
+      "rule": "CVC",
+      "vowel": "E",
+      "sound": "Short E (এ)",
+      "split": "B (ব) + E (এ) + D (ড)",
+      "bn": "বেড",
+      "meaning": "বিছানা"
+    },
+    {
+      "word": "RED",
+      "rule": "CVC",
+      "vowel": "E",
+      "sound": "Short E (এ)",
+      "split": "R (র) + E (এ) + D (ড)",
+      "bn": "রেড",
+      "meaning": "লাল"
+    },
+    {
+      "word": "PEN",
+      "rule": "CVC",
+      "vowel": "E",
+      "sound": "Short E (এ)",
+      "split": "P (প) + E (এ) + N (ন)",
+      "bn": "পেন",
+      "meaning": "কলম"
+    },
+    {
+      "word": "PIN",
+      "rule": "CVC",
+      "vowel": "I",
+      "sound": "Short I (ই)",
+      "split": "P (প) + I (ই) + N (ন)",
+      "bn": "পিন",
+      "meaning": "আলপিন"
+    },
+    {
+      "word": "SIT",
+      "rule": "CVC",
+      "vowel": "I",
+      "sound": "Short I (ই)",
+      "split": "S (স) + I (ই) + T (ট)",
+      "bn": "সিট",
+      "meaning": "বসা"
+    },
+    {
+      "word": "BIG",
+      "rule": "CVC",
+      "vowel": "I",
+      "sound": "Short I (ই)",
+      "split": "B (ব) + I (ই) + G (গ)",
+      "bn": "বিগ",
+      "meaning": "বড়"
+    },
+    {
+      "word": "HOT",
+      "rule": "CVC",
+      "vowel": "O",
+      "sound": "Short O (অ)",
+      "split": "H (হ) + O (অ) + T (ট)",
+      "bn": "হট",
+      "meaning": "গরম"
+    },
+    {
+      "word": "DOG",
+      "rule": "CVC",
+      "vowel": "O",
+      "sound": "Short O (অ)",
+      "split": "D (ড) + O (অ) + G (গ)",
+      "bn": "ডগ",
+      "meaning": "কুকুর"
+    },
+    {
+      "word": "BOX",
+      "rule": "CVC",
+      "vowel": "O",
+      "sound": "Short O (অ)",
+      "split": "B (ব) + O (অ) + X (ক্স)",
+      "bn": "বক্স",
+      "meaning": "বাক্স"
+    },
+    {
+      "word": "SUN",
+      "rule": "CVC",
+      "vowel": "U",
+      "sound": "Short U (আ)",
+      "split": "S (স) + U (আ) + N (ন)",
+      "bn": "সান",
+      "meaning": "সূর্য"
+    },
+    {
+      "word": "CUP",
+      "rule": "CVC",
+      "vowel": "U",
+      "sound": "Short U (আ)",
+      "split": "C (ক) + U (আ) + P (প)",
+      "bn": "কাপ",
+      "meaning": "পেয়ালা"
+    },
+    {
+      "word": "BUS",
+      "rule": "CVC",
+      "vowel": "U",
+      "sound": "Short U (আ)",
+      "split": "B (ব) + U (আ) + S (স)",
+      "bn": "বাস",
+      "meaning": "বাসগাড়ি"
+    },
+    {
+      "word": "GAME",
+      "rule": "VCV",
+      "vowel": "A",
+      "sound": "Long A (এ)",
+      "split": "G (গ) + A (এ) + M (ম) + E (চুপ)",
+      "bn": "গেম",
+      "meaning": "খেলা"
+    },
+    {
+      "word": "CAKE",
+      "rule": "VCV",
+      "vowel": "A",
+      "sound": "Long A (এ)",
+      "split": "C (ক) + A (এ) + K (ক) + E (চুপ)",
+      "bn": "কেক",
+      "meaning": "কেক"
+    },
+    {
+      "word": "HERE",
+      "rule": "VCV",
+      "vowel": "E",
+      "sound": "Long E (ই)",
+      "split": "H (হ) + E (ই) + R (র) + E (চুপ)",
+      "bn": "হিয়ার",
+      "meaning": "এখানে"
+    },
+    {
+      "word": "THESE",
+      "rule": "VCV",
+      "vowel": "E",
+      "sound": "Long E (ই)",
+      "split": "TH (দ) + E (ই) + S (জ) + E (চুপ)",
+      "bn": "দীজ",
+      "meaning": "এইগুলি"
+    },
+    {
+      "word": "KITE",
+      "rule": "VCV",
+      "vowel": "I",
+      "sound": "Long I (আই)",
+      "split": "K (ক) + I (আই) + T (ট) + E (চুপ)",
+      "bn": "কাইট",
+      "meaning": "ঘুড়ি"
+    },
+    {
+      "word": "TIME",
+      "rule": "VCV",
+      "vowel": "I",
+      "sound": "Long I (আই)",
+      "split": "T (ট) + I (আই) + M (ম) + E (চুপ)",
+      "bn": "টাইম",
+      "meaning": "সময়"
+    },
+    {
+      "word": "HOME",
+      "rule": "VCV",
+      "vowel": "O",
+      "sound": "Long O (ও)",
+      "split": "H (হ) + O (ও) + M (ম) + E (চুপ)",
+      "bn": "হোম",
+      "meaning": "বাড়ি"
+    },
+    {
+      "word": "ROSE",
+      "rule": "VCV",
+      "vowel": "O",
+      "sound": "Long O (ও)",
+      "split": "R (র) + O (ও) + S (জ) + E (চুপ)",
+      "bn": "রোজ",
+      "meaning": "গোলাপ ফুল"
+    },
+    {
+      "word": "CUTE",
+      "rule": "VCV",
+      "vowel": "U",
+      "sound": "Long U (ইউ)",
+      "split": "C (ক) + U (ইউ) + T (ট) + E (চুপ)",
+      "bn": "কিউট",
+      "meaning": "সুন্দর / মিষ্টি"
+    },
+    {
+      "word": "TUBE",
+      "rule": "VCV",
+      "vowel": "U",
+      "sound": "Long U (ইউ)",
+      "split": "T (ট) + U (ইউ) + B (ব) + E (চুপ)",
+      "bn": "টিউব",
+      "meaning": "নল"
+    },
+    {
+      "word": "RAIN",
+      "rule": "CVVC",
+      "vowel": "A",
+      "sound": "Long A (এ)",
+      "split": "R (র) + A (এ) + I (চুপ) + N (ন)",
+      "bn": "রেইন",
+      "meaning": "বৃষ্টি"
+    },
+    {
+      "word": "TAIL",
+      "rule": "CVVC",
+      "vowel": "A",
+      "sound": "Long A (এ)",
+      "split": "T (ট) + A (এ) + I (চুপ) + L (ল)",
+      "bn": "টেইল",
+      "meaning": "লেজ"
+    },
+    {
+      "word": "NEED",
+      "rule": "CVVC",
+      "vowel": "E",
+      "sound": "Long E (ঈ)",
+      "split": "N (ন) + E (ঈ) + E (চুপ) + D (ড)",
+      "bn": "নীড",
+      "meaning": "প্রয়োজন"
+    },
+    {
+      "word": "CLEAN",
+      "rule": "CVVC",
+      "vowel": "E",
+      "sound": "Long E (ঈ)",
+      "split": "CL (ক্ল) + E (ঈ) + A (চুপ) + N (ন)",
+      "bn": "ক্লীন",
+      "meaning": "পরিষ্কার"
+    },
+    {
+      "word": "READ",
+      "rule": "CVVC",
+      "vowel": "E",
+      "sound": "Long E (ঈ)",
+      "split": "R (র) + E (ঈ) + A (চুপ) + D (ড)",
+      "bn": "রীড",
+      "meaning": "পড়া"
+    },
+    {
+      "word": "BOAT",
+      "rule": "CVVC",
+      "vowel": "O",
+      "sound": "Long O (ও)",
+      "split": "B (ব) + O (ও) + A (চুপ) + T (ট)",
+      "bn": "বোট",
+      "meaning": "নৌকা"
+    },
+    {
+      "word": "ROAD",
+      "rule": "CVVC",
+      "vowel": "O",
+      "sound": "Long O (ও)",
+      "split": "R (র) + O (ও) + A (চুপ) + D (ড)",
+      "bn": "রোড",
+      "meaning": "রাস্তা"
+    },
+    {
+      "word": "FRUIT",
+      "rule": "CVVC",
+      "vowel": "U",
+      "sound": "Long U (ঊ)",
+      "split": "FR (ফ্র) + U (ঊ) + I (চুপ) + T (ট)",
+      "bn": "ফ্রুট",
+      "meaning": "ফল"
+    },
+    {
+      "word": "BALL",
+      "rule": "VCC",
+      "vowel": "A",
+      "sound": "Short A (অ)",
+      "split": "B (ব) + A (অ) + LL (ল)",
+      "bn": "বল",
+      "meaning": "খেলার বল"
+    },
+    {
+      "word": "HAND",
+      "rule": "VCC",
+      "vowel": "A",
+      "sound": "Short A (অ্যা)",
+      "split": "H (হ) + A (অ্যা) + N (ন) + D (ড)",
+      "bn": "হ্যান্ড",
+      "meaning": "হাত"
+    },
+    {
+      "word": "BELL",
+      "rule": "VCC",
+      "vowel": "E",
+      "sound": "Short E (এ)",
+      "split": "B (ব) + E (এ) + LL (ল)",
+      "bn": "বেল",
+      "meaning": "ঘণ্টা"
+    },
+    {
+      "word": "NEST",
+      "rule": "VCC",
+      "vowel": "E",
+      "sound": "Short E (এ)",
+      "split": "N (ন) + E (এ) + S (স) + T (ট)",
+      "bn": "নেস্ট",
+      "meaning": "পাখির বাসা"
+    },
+    {
+      "word": "MILK",
+      "rule": "VCC",
+      "vowel": "I",
+      "sound": "Short I (ই)",
+      "split": "M (ম) + I (ই) + L (ল) + K (ক)",
+      "bn": "মিল্ক",
+      "meaning": "দুধ"
+    },
+    {
+      "word": "FISH",
+      "rule": "VCC",
+      "vowel": "I",
+      "sound": "Short I (ই)",
+      "split": "F (ফ) + I (ই) + SH (শ)",
+      "bn": "ফিশ",
+      "meaning": "মাছ"
+    },
+    {
+      "word": "DUCK",
+      "rule": "VCC",
+      "vowel": "U",
+      "sound": "Short U (আ)",
+      "split": "D (ড) + U (আ) + CK (ক)",
+      "bn": "ডাক",
+      "meaning": "হাঁস"
     }
   ]
 }
