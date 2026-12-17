@@ -1,23 +1,38 @@
 {
   "name": "বাল্য গুরুকুল — সনাতন শিক্ষালয়",
   "short_name": "বাল্য গুরুকুল",
+  "description": "ছোট ও বড়দের সনাতন সংস্কৃতি, পবিত্র গ্রন্থ, মন্ত্র, ভজন ও শিক্ষার আসর",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#FAF6F0",
-  "theme_color": "#D95D24",
+  "theme_color": "#8B1E24",
   "lang": "bn",
   "icons": [
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

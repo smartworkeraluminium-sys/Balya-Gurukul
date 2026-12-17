@@ -1,8 +1,20 @@
-const CACHE_NAME = 'balya-gurukul-v12-firebase';
-const CORE = ['./index.html', './manifest.json', './logo.png', './icon-192.png', './icon-512.png'];
+const CACHE_NAME = 'balya-gurukul-v13-complete';
+const CORE = [
+  './index.html',
+  './manifest.json',
+  './logo.png',
+  './icon-192.png',
+  './icon-512.png',
+  './apple-touch-icon.png',
+  './images/books/gita.jpg',
+  './images/books/ramayana.jpg',
+  './images/books/mahabharata.jpg',
+  './images/books/shiva_purana.jpg',
+  './images/books/garuda_purana.jpg'
+];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(CORE)));
+  e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(CORE).catch(() => {})));
   self.skipWaiting();
 });
 
