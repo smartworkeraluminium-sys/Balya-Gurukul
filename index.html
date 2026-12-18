@@ -661,6 +661,11 @@
           <span class="q-title">পবিত্র ধর্মগ্রন্থ লাইব্রেরি (শুধু পড়ার জন্য)</span>
           <span class="q-sub">শ্রীমদ্ভগবদ্গীতা • বাল্মীকি রামায়ণ • মহাভারত • শিব পুরাণ • গরুড় পুরাণ</span>
         </button>
+        <button class="q-card" onclick="openAppView('viewGallery')" style="grid-column: span 2; background:#FFF9F2; border-color:#E8C39E;">
+          <span class="q-emoji">📸</span>
+          <span class="q-title">ভক্তি গ্যালারি ও আজকের ফটো পোস্ট (<span id="homeGalleryCount">0</span>)</span>
+          <span class="q-sub">অ্যাডমিন থেকে ছাড়া নতুন ছবি ও শুভ দর্শন দেখুন</span>
+        </button>
       </div>
 
       <div class="sub-tabs">
@@ -716,6 +721,14 @@
 
   <div id="viewBookReader" class="app-view">
     <div id="bookReaderMount"></div>
+  </div>
+
+  <div id="viewGallery" class="app-view">
+    <div class="card" style="background:linear-gradient(135deg,#FFF7EC,#FDECE0); border-color:#EBCAB0;">
+      <div class="card-title">📸 ভক্তি গ্যালারি — ফটো পোস্ট</div>
+      <div style="font-size:0.8rem; color:var(--muted); margin-top:3px;">গুরুকুলের নতুন ছবি ও প্রতিদিনের শুভ দর্শন</div>
+    </div>
+    <div id="galleryFeedMount"></div>
   </div>
 
   <div id="viewGames" class="app-view">
@@ -1076,6 +1089,7 @@ function applyExternalData(d) {
   if (d.gita && d.gita.length) DATA.gita = d.gita;
   if (d.stotras && d.stotras.length) DATA.stotras = d.stotras;
   if (d.songs && d.songs.length) DATA.songs = d.songs;
+  if (Array.isArray(d.photoPosts)) DATA.photoPosts = d.photoPosts;
   if (d.mantras && d.mantras.length) DATA.mantras = d.mantras;
   if (d.vansha && d.vansha.length) DATA.vansha = d.vansha;
   if (d.sanatanQA && d.sanatanQA.length) DATA.sanatanQA = d.sanatanQA;
@@ -1300,12 +1314,17 @@ function renderAll() {
   `).join('');
 
   const songsHtml = (DATA.songs || []).map((s, i) => {
-    const isVid = s.audio && /\.(mp4|webm|m4v|mov)(\?.*)?$/i.test(s.audio);
-    const badge = isVid ? '<span class="media-type-badge">🎬 ভিডিও→অডিও</span>' : (s.audio ? '<span class="media-type-badge">🎵 অডিও</span>' : '');
-    return `
-    <div class="card">
-      <div class="card-head">
-        <div class="card-title">${s.emoji || '🎵'} ${s.title} ${badge}</div>
+    const isVid = /\.(mp4|webm|mov|m4v)(\?|$)/i.test(s.audio || '');
+    const badge = isVid ? '<span class="media-type-badge">🎬 ভিডিও অডিও</span>' : '';
+    const coverHtml = s.img
+      ? `<img src="${s.img}" alt="${s.title}" onerror="this.style.display='none'" style="width:58px;height:58px;object-fit:cover;border-radius:12px;border:1.5px solid #E8C39E;flex-shrink:0;" />`
+      : `<div style="width:52px;height:52px;border-radius:12px;background:#FDECE2;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0;">${s.emoji || '🎵'}</div>`;
+    return `<div class="card">
+      <div class="card-head" style="align-items:center;">
+        <div style="display:flex;align-items:center;gap:10px;min-width:0;flex:1;">
+          ${coverHtml}
+          <div class="card-title" style="line-height:1.3;">${s.title}${badge}</div>
+        </div>
         <button class="listen-btn" onclick="playSong(${i}, this)">🔊 শুনুন</button>
       </div>
       <div class="card-body">${s.lyrics || ''}</div>
@@ -1315,6 +1334,7 @@ function renderAll() {
   const aSongsEl = document.getElementById('aSongs');
   if (aSongsEl) aSongsEl.innerHTML = songsHtml;
   renderSacredBooksShelf();
+  if (typeof renderPhotoGallery === 'function') renderPhotoGallery();
 
   renderNumbers();
   renderHabits();
@@ -2635,6 +2655,25 @@ async function triggerPwaInstall() {
 
 
 
+
+function renderPhotoGallery() {
+  const posts = Array.isArray(DATA.photoPosts) ? DATA.photoPosts : [];
+  const cnt = document.getElementById('homeGalleryCount');
+  if (cnt) cnt.textContent = posts.length;
+  const mount = document.getElementById('galleryFeedMount');
+  if (!mount) return;
+  if (!posts.length) {
+    mount.innerHTML = '<div class="card" style="text-align:center; color:var(--muted); font-size:0.86rem;">এখনো কোনো ফটো পোস্ট দেওয়া হয়নি। অ্যাডমিন প্যানেল থেকে ছবি পোস্ট করলেই এখানে দেখাবে!</div>';
+    return;
+  }
+  mount.innerHTML = posts.map(p => `
+    <div class="card" style="padding:10px;">
+      <img src="${p.img}" alt="ভক্তি গ্যালারি ছবি" style="width:100%; border-radius:12px; display:block; max-height:420px; object-fit:cover; background:#FFF8EE; border:1px solid var(--border);" />
+      <div style="margin-top:9px; font-weight:800; font-size:0.94rem; color:var(--ink); line-height:1.45;">${p.caption || ''}</div>
+      ${p.date ? `<div style="font-size:0.74rem; color:var(--muted); margin-top:4px;">📅 ${p.date}</div>` : ''}
+    </div>
+  `).join('');
+}
 
 renderAll();
 buildBoard();
